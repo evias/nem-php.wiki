@@ -97,10 +97,10 @@ If you are using Laravel or Lumen, you will need to register the Service Provide
 
 Important versions listed below. Refer to the [Changelog](CHANGELOG.md) for a full history of the project.
 
-- [0.1.0](CHANGELOG.md#v010) - future release
-- [0.0.3](CHANGELOG.md#v003) - ongoing development
-- [0.0.2](CHANGELOG.md#v002) - 2017-02-18
-- [0.0.1](CHANGELOG.md#v001) - 2017-02-04
+- [0.1.0](https://github.com/evias/php-nem-laravel/blob/master/CHANGELOG.md#v010) - future release
+- [0.0.3](https://github.com/evias/php-nem-laravel/blob/master/CHANGELOG.md#v003) - ongoing development
+- [0.0.2](https://github.com/evias/php-nem-laravel/blob/master/CHANGELOG.md#v002) - 2017-02-18
+- [0.0.1](https://github.com/evias/php-nem-laravel/blob/master/CHANGELOG.md#v001) - 2017-02-04
 
 ## License
 
